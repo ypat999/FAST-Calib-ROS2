@@ -3,14 +3,14 @@
 #   /mnt/dataset/slam_data/calib/camera_intrinsic.yaml），不要手工截断或改写尾数。
 fast_calib:
   ros__parameters:
-    fx: 708.63125924497740
-    fy: 708.71513587278127
-    cx: 644.49372682521789
-    cy: 495.88359175254533
-    k1: 0.054466418090825280
-    k2: -0.045147373415016401
-    p1: 0.0000085461102120314711
-    p2: 0.0010486594840736336
+    fx: 711.6090667175
+    fy: 711.3351759805
+    cx: 646.4386478695
+    cy: 491.0211525744
+    k1: 0.0497170867
+    k2: -0.0483412629
+    p1: -0.0001973212
+    p2: -0.0001345057
 
     # Calibration target parameters (official FAST-Calib board: 1.3 m x 0.9 m)
     marker_size: 0.2
@@ -29,8 +29,8 @@ fast_calib:
     z_max: 1.70
 
     lidar_topic: "/livox/lidar"
-    bag_path: "/mnt/dataset/slam_data/calib/all_ros2_pc2"
-    image_path: "/mnt/dataset/slam_data/calib/img_0120.png"
+    bag_path: "/home/ywj/slam_data/livo_bag/calib/all_ros2"
+    image_path: "/home/ywj/slam_data/livo_bag/calib/img_0120.png"
 
     # Multi-shot calibration (optional): when these lists are non-empty they
     # take priority over the single bag_path/image_path above. Each bag is

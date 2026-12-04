@@ -29,17 +29,16 @@ fast_calib:
     z_max: 1.70
 
     lidar_topic: "/livox/lidar"
-    bag_path: "/mnt/dataset/slam_data/calib/all_ros2_pc2"
-    image_path: "/mnt/dataset/slam_data/calib/img_0120.png"
+    bag_path: "/home/ywj/slam_data/livo_bag/all_ros2"
+    image_path: "/home/ywj/slam_data/calib_local/img_0120.png"
 
     # Multi-shot calibration (optional): when these lists are non-empty they
     # take priority over the single bag_path/image_path above. Each bag is
     # paired with the image at the same index; record each shot statically.
-    # 注意：这两键**不能写成空列表 `[]`** —— rclcpp 会抛
-    #   InvalidParameterValueException: parameter_value_from failed for 'bag_paths'
-    # 节点启动即 abort（2026-11-17 实测）。不用多 shot 时整行注释掉即可，
-    # buildShots() 会自动回退到上面的单个 bag_path/image_path。
-    # bag_paths:
+    # 注意：不能写空的 `[]`，rclcpp 无法从空序列推断参数类型，会抛
+    # InvalidParameterValueException；单 shot 时保持这两行注释即可（默认即空）。
+    # bag_paths: []
+    # image_paths: []
     #   - "/path/to/bag1"
     #   - "/path/to/bag2"
     # image_paths:
